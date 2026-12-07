@@ -24,7 +24,7 @@ Unzip the whole folder first (right-click, Extract All), then open `index.html` 
 
 ## Contact form
 
-The form opens an email to info@qisoptimalsolutions.com. To send enquiries without opening an email app, set the form `action` in `contact/index.html` to a form service address.
+The form opens an email to info@qisoptimalsl.com. To send enquiries without opening an email app, set the form `action` in `contact/index.html` to a form service address.
 
 
 
