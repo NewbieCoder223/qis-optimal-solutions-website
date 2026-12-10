@@ -2,7 +2,7 @@
 [].forEach.call(n.querySelectorAll('a'),function(a){if(a.getAttribute('data-p')===cur)a.setAttribute('aria-current','page')});
 b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
 var f=document.getElementById('f');if(!f)return;
-f.addEventListener('submit',function(e){if(/YOUR_FORM_ID/.test(this.action)){e.preventDefault();var f=this,v=function(n){return f.elements[n].value.trim()};var body='Name: '+v('name')+'\r\nCompany: '+v('company')+'\r\nEmail: '+v('email')+'\r\nService: '+v('service')+'\r\n\r\n'+v('message');location.href='mailto:info@qisoptimalsolutions.com?subject='+encodeURIComponent('Website enquiry: '+v('service'))+'&body='+encodeURIComponent(body);document.getElementById('ok').style.display='inline'}});
+f.addEventListener('submit',function(e){if(/YOUR_FORM_ID/.test(this.action)){e.preventDefault();location.href='mailto:info@qisoptimalsl.com';document.getElementById('ok').style.display='inline'}});
 })();
 (function(){
 var v=document.querySelector('.band video');if(v){if(matchMedia('(prefers-reduced-motion: reduce)').matches)v.remove();else{v.addEventListener('playing',function(){v.classList.add('ok')});v.addEventListener('error',function(){v.remove()},true);new IntersectionObserver(function(a){a[0].isIntersecting?v.play&&v.play().catch(function(){}):v.pause()}).observe(v)}}
